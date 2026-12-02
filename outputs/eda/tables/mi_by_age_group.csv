@@ -1,0 +1,5 @@
+age_group,ecgs,patients,mi_cases,mi_rate,enough_mi_to_test
+60-74,7458,6342,2307,0.309,True
+40-59,6903,6023,1412,0.205,True
+75+,4591,3932,1620,0.353,True
+<40,2847,2608,130,0.046,True

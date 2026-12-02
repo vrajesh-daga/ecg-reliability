@@ -1,0 +1,6 @@
+site_label,ecgs,patients,median_age,pct_sex_code_1,mi_cases,mi_rate_pct,mi_cases_in_test_fold,pct_human_validated,pct_second_opinion,pct_mi_labels_certain,pct_signal_issue
+site 0,8940,7287,55.0,39.0,2390,26.7,78,35.8,1.4,60.4,34.1
+site 1,6294,6007,68.0,54.1,1300,20.7,124,100.0,5.6,46.5,8.1
+site 2,5075,4216,68.0,55.2,1382,27.2,283,100.0,1.1,50.7,22.5
+site 3,576,519,67.0,45.0,199,34.5,41,100.0,1.4,60.3,33.2
+site 4,100,95,64.0,40.0,28,28.0,1,100.0,0.0,60.7,11.0

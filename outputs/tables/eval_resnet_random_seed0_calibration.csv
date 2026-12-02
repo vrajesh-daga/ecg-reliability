@@ -1,0 +1,2 @@
+split,actual_mi_rate,development_mi_rate,mean_predicted,mean_predicted_after_prevalence_correction
+test_familiar,0.2502274795268426,0.24736601007787448,0.23046977593169451,0.23132304105492643

@@ -1,0 +1,16 @@
+ECGs: 21799   patients: 18869
+Patients with more than one ECG: 2111 (11.2%); most ECGs for one patient: 10
+Folds keep each patient in one fold, so the test fold has no training patients: True
+ECGs with a pacemaker note: 291
+ECGs with extra beats noted: 1949
+
+Share of each device's ECGs from its main site (near 1.0 = device and site overlap):
+device
+AT-6 C        1.000
+AT-60 3       1.000
+CS-12         1.000
+AT-6 C 5.5    0.998
+AT-6 C 5.8    0.997
+CS100 3       0.990
+CS-12 E       0.978
+AT-6 6        0.950
